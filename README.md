@@ -83,7 +83,9 @@ The results indicate that `adult_male`, passenger class, and fare were among the
 This project provided practical experience in building and evaluating machine learning classification models. It also demonstrated that hyperparameter tuning does not always improve every evaluation metric and that model performance should be assessed using multiple metrics rather than accuracy alone.
 
 ## Google Colab Notebook
-[Open Project Notebook](https://colab.research.google.com/drive/1zM6NiibMGQMODWhqbrwhi6fiABeMXGGr?usp=drive_link)
+[NOtebook-1 WEEK-1](https://colab.research.google.com/drive/1i1IsujxllzsoRyHeKaGdZStdOwe4B1f_?usp=drive_link)
+[Notebook-2 WEEK-2](https://colab.research.google.com/drive/1uVnLkN_I9tmrg77YDQFWf2W4cmrYrFto?usp=drive_link)
+[Notebook-3 WEEK-3&4](https://colab.research.google.com/drive/1zM6NiibMGQMODWhqbrwhi6fiABeMXGGr?usp=drive_link)
 
 ---
 
